@@ -1,0 +1,9 @@
+Build university queue UI
+im encountering a problem
+im encountering a problem
+im encountering a problem
+im encountering a problem
+im encountering a problem
+can you gather all the prompts i sent (just the text). and compile them all in a txt file which i can delete later.
+is there a text limit on how much i can type in the prompt?
+well try to filter this, this is the entire chat history, including your replies. only include my prompts.
